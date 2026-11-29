@@ -1,3 +1,10 @@
+---
+title: "Cel Rebuilt"
+author: "Anicetus"
+description: "The tiny yet mighty, sturdy and swift 3D printer designed and optimized to run at tremendous speeds - redesigned from the ground up to be totally parametric and to replace flaws in the original design."
+created_at: "2026-11-13"
+---
+
 # November 14, 2026: Ordered new parts for the rebuild, began frame + z-axis
 
 Today (well, yesterday) I started work on rebuilding the Anicept Cel. My original design + build had many flaws, which I'll be addressing and fixing as I completely revamp the design to be parametric, to look nicer, and, ofc, to function better. So far I've remade the frame–I spent a lot of time sketching the 4040 alum. extrusions that I maybe shouldn't have... constraining the whole thing turned out to be more complex than I'd thought it'd be. Oh well, it's done now. I've also started remaking the Z axis, which is probably the area that needs the most reworking. I'm creating a proper gear belt tensioning system (which the last desperately needed) to make installation way easier, and I'm making the motor box waaaay better looking by cutting down on its unnecessary bulk. Here's what I've got so far:
