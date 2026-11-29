@@ -1,0 +1,139 @@
+# November 14, 2026: Ordered new parts for the rebuild, began frame + z-axis
+
+Today (well, yesterday) I started work on rebuilding the Anicept Cel. My original design + build had many flaws, which I'll be addressing and fixing as I completely revamp the design to be parametric, to look nicer, and, ofc, to function better. So far I've remade the frame–I spent a lot of time sketching the 4040 alum. extrusions that I maybe shouldn't have... constraining the whole thing turned out to be more complex than I'd thought it'd be. Oh well, it's done now. I've also started remaking the Z axis, which is probably the area that needs the most reworking. I'm creating a proper gear belt tensioning system (which the last desperately needed) to make installation way easier, and I'm making the motor box waaaay better looking by cutting down on its unnecessary bulk. Here's what I've got so far:
+
+![](https://fabricate.hackclub-assets.com/7e48e375a3c88e524a8951a6369435ea63461a66989d08e19d8118a5fe29fb6a/image-png/image.png)
+
+![](https://fabricate.hackclub-assets.com/33f8eb1d727bdc70e0e0d5b8f3b33b41b359edc3b5ce36edfa589f2756137866/image-png/image.png)
+
+I took a lot of inspiration from kevinakasam's belted ender 3 design in terms of the motor box, but I do still, of course, plan to make it entirely my own. As an aside:
+
+![](https://fabricate.hackclub-assets.com/d514c3f79287acb53eb2d9a57c2a63383f21e34bd7bf495636770e9a145b88e0/image-png/image.png)
+
+i hate you, aliexpress
+
+**Total time spent: 2h**
+
+# November 19, 2026: A bunch of Z axis redesign work
+
+Over the past few days (retroactive journaling my beloved) I've been continuing a ton of work on the z axis, and like absolutely locking in to almost complete the bottom motor base thingy. I first moved it to be at a 45-degree angle, so that the motor can tension downwards and away from the pulley, rather than sideways to do basically nothing like the previous design did. I setup a 10mm motion range and modeled belts for the tensioned and lax positions to see exactly where it needs to be put to have a range from about 190mm belt to 210mm belt. I had to tweak the dimensions of what I did last time somewhat and move the motor backwards, but it should be fine; the modeled motors are longer than the ones I actually have, but I'm still making sure the design supports these larger kinds. I took measurements from the previous design to see how much room is between the big 80T gear and where the belts connect to the x axis for two reasons: first, to see how much vertical space I have to accommodate the motor having downward travel room, and second, to shorten the main Z belt length. I want to shorten this so that I'm able to use the belts I've already cut in a traditional wrap-around locking style; here's my old design:
+![](https://fabricate.hackclub-assets.com/dcae620fe876848e8be3829d8fd251a63c60b438a00263f03814fff0f6d31218/image-png/image.png)
+And what I'm going for this time:
+![](https://fabricate.hackclub-assets.com/c5b4e4ef433565bceacdb9875ba21fe6406ff297ce24cd46e1d33e39013f1447/image-png/image.png)
+(Images from https://drmrehorst.blogspot.com/2018/12/another-interesting-3d-printer-failure.html)
+
+The second image, of course, requires more belt length than the first. That's why moving the bottom pulley up is essential, and I was very pleased to find it can be moved over 30mm upwards! Since it's a two-way belt path, that's a total of 60mm of belt saved, or 30mm extra length on each end that goes into the clamping block. This, coupled with the probable shortening of the belt via the top pulley moving downwards, will make the Z axis way sturdier and more sound.
+
+![](https://fabricate.hackclub-assets.com/3b9956a9aeebd105acb29d8819f2ce7112444ec27a0fee2d271d2872f33f57ef/image-png/image.png)
+
+![](https://fabricate.hackclub-assets.com/e16fa172525a549804bc1e139b5925d1b3e919e355187e61d86d91d2528ffb59/image-png/image.png)
+
+Anyways, I next began to mount the motor. Again, leaving a 10mm tensioning distance, I made a block that mounts onto the bottom extrusion and has a screw hole at the back for the M5 bolt that pulls the tensioning "hat" on the stepper motor. I made sure the screw had enough room to stick inside the tensioner when fully tight, but also to reach the nut when fully released.
+
+![](https://fabricate.hackclub-assets.com/b1ae27e9df73b6ac226faac0544586e967ca4aeeceb4c6e45756e3fd3185e787/image-png/image.png)
+
+![](https://fabricate.hackclub-assets.com/624dcfa4fd32425877c12c02d20ef46af4deed5edf5a6539383fe60eaa5b429d/image-png/image.png)
+
+I gave the pulley system a mount of its own (to be attached to the neighboring extrusion and to the motor's mount), making sure to add tolerances between all the 3d printed parts and the pulleys themselves—something I neglected before.
+
+![](https://fabricate.hackclub-assets.com/b909c3d563afc61dd2e0ff1541f33e6fd7511821130eff693b97c36b9efd71da/image-png/image.png)
+
+![](https://fabricate.hackclub-assets.com/2d4087a64971a125859a32260ebb8925fa4a7385464a1e0d208d23b3d1970ac6/image-png/image.png)
+
+Finally, I added a shroud to the whole shebang, complete with lil holes to align the pulley bearing setup and to access the tightening/guide screws on the motor mount.
+
+![](https://fabricate.hackclub-assets.com/a35f642a2bc3cd2793cf73341d2082a1fb9fc089e9daef8f69aeb90ded97ba67/image-png/image.png)
+
+So far, I haven't added anything to connect the 3D-printed parts together (excepting the screws for the motor's hat), so that's definitely something I'll have to do soon. I'll probably also add some decoration to the flat face on the side, and I'll almost definitely make the access holes on the shroud way smaller (I just used predefined lines from the 6mm screw head holes). It's really coming together!!
+
+**Total time spent: 3h 30m**
+
+# November 21, 2026: almost done with z axis motor block!
+
+today i did exactly what i said i would! first i added decoration to the flat side face:
+
+![](https://fabricate.hackclub-assets.com/c059a65424b417433d8e4e1df1d383e920d6ee607e0ec8246bd82d754ce0211d/image-png/image.png)
+
+this was surprisingly difficult, as i'm not really used to filling in blank area like this, and i wasn't sure what design to make. at first i thought a stripey design would be cool, (it wasn't), and then i tried a concentric-style "ripple" pattern... but it looked like the twitter logo. so i decided to go basic and just wrap "anicept" with a funky shape. if it works, it works
+
+next i made screw spots to mount the main motor piece:
+
+![](https://fabricate.hackclub-assets.com/f6c7d26c173a92d668d2f6b9179119465bbc1accc6cedd445b3e7a27c66a3048/image-png/image.png)
+
+as you can see, it screws onto the extrusion in four places, including directly bolting into the tapped end. I also added "teardrop" thingies to make sure that the screws fit easily and with plenty of tolerance.
+
+I then added screws for the motor shroud, positioned on the inside of the sliding thingy: (when not tensioned, they're easily accessible)
+
+![](https://fabricate.hackclub-assets.com/29df1fa0f3adad7dfcbed8cacef2fdb8c6a415b966cf1be61a2063ca39b299b9/image-png/image.png)
+
+![](https://fabricate.hackclub-assets.com/4f1b8727866fb2b3f45cd71d4c05c8a61c0dcd6869dfe2a104ae8194be6d154b/image-png/image.png)
+
+these were the only spots that I found for screws, but I think it'll be enough, since the shroud won't bear hardly any force—the tension from the gear reduction will counter the tension of the z axis belt, if anything.
+
+my next order of business was mounting the gear reduction holder. I'm not actually sure whether I'll connect this piece to the main body... ehhh i probably will somehow.... but anyways I'm planning to use two m5's and two sliding t-nuts to connect it to the vertical extrusion. I haven't modeled this yet, but I did pave the way for it by figuring out what it's gonna look like.
+
+![](https://fabricate.hackclub-assets.com/9ec7a561604ab744e8c884de627a2610183a5fa61648de7139354db1c8261aaa/image-png/image.png)
+
+I'm planning to extend a lil bit off of that flat surface (don't worry, that's not the flat surface for printing on) outwards for those two m5 screws, so that i can install the thing up high on that extrusion, mount the whole gear reduction setup (except for the shroud), and then drag the whole thing down, tighten the m5's, and connect it to the already-mounted main body (which has the motor already in place). then I'll add the shroud and tension the motor, and voila, 'tis assembled
+
+idk i'll figure out how ima attach the main body and the pulley holder soon; I figure I'll probably be moving the main body's bottom middle mounting screw over a bit to allow room for installing heat set inserts and such
+
+**Total time spent: 3h**
+
+# November 22, 2026: finished z motor block :yay:
+
+today i finished up the z axis motor block thingy! first i changed the pulley reduction holder thingy to extend outwards and have a lil attachment screw:
+
+![](https://fabricate.hackclub-assets.com/093526c283852196194a8a4473b9d3a559faf4952775de6b24fe6c1d4ce0d991/image-png/image.png)
+
+![](https://fabricate.hackclub-assets.com/ee53a722fe58d64874a721eebbcc75dd6e08cece915621ce8245e61733580971/image-png/image.png)
+
+and then i added some mounts onto the extrusion, making sure the screws are accessible from the back even with the motor in place.
+
+![](https://fabricate.hackclub-assets.com/52d8d81a68921ff4232300d8e2a69023feaaa6a8b66ad486a29798d50feda39b/image-png/image.png)
+
+I then added screws for everything:
+
+![](https://fabricate.hackclub-assets.com/022177595a80a95419cb1317eb86804f24c9dd11c203c72b57ed46bcfcdcf499/image-png/image.png)
+
+![](https://fabricate.hackclub-assets.com/1c32eaabb2d3d9b2eaf42d4b402c2ba2783aee4de257713eb22f8eab4b91e76e/image-png/image.png)
+
+![](https://fabricate.hackclub-assets.com/6cf0b2592cd44e7748793de5479e01e7259289062c3481a98874a4e4c5878c2d/image-png/image.png)
+
+and i mirrored it onto the other side! I had to rigid group the mirrored side though, because fusion doesn't mirror constraints and i don't wanna remake em all
+
+![](https://fabricate.hackclub-assets.com/3699d984ea24c5af17e9f31d4fdc3efb74bb69bfae60cd50f465991258105c66/image-png/image.png)
+
+next I experimented with the animation feature to try and make an assembly video, but it was pretty tedious moving each component around and organizing the times and whatnot. I may do it in the future, but not right now... it was really good to learn how it works though! it's pretty simple
+
+![](https://fabricate.hackclub-assets.com/87dbcf03b5f5ac8c19b65cc092934fc91020ac10abfd0798a481666effcc1f1c/image-png/image.png)
+
+![](https://fabricate.hackclub-assets.com/b6a26e381e59dc786848012d93381267d0217af2e7c582705deb69dae097f119/image-png/image.png)
+
+**Total time spent: 2h 24m**
+
+# November 29, 2026: completed z axis
+
+i've finished the z axis! that just means making the lil top pulley holders. i'll let the pictures speak for themselves:
+
+![](https://fabricate.hackclub-assets.com/096a565eb234a7ee5706fdfa48a6cb5a2e2b3a867afae448b06558c6f8cdac6a/image-png/image.png)
+
+![](https://fabricate.hackclub-assets.com/a04a2a37b533fa624bed24e140e537797eecd2896255dd4473491e9628b8de4b/image-png/image.png)
+
+![](https://fabricate.hackclub-assets.com/146dab08a9a557cfbbea0cff9781505007ba542481f3bf925dca51e0fd96433f/image-png/image.png)
+
+![](https://fabricate.hackclub-assets.com/8165816e5c624d73d55246222b02e6cfe3a6681a9182a699c902d94b7ac52aa1/image-png/image.png)
+
+![](https://fabricate.hackclub-assets.com/b15428310b948a62a6f8edfba6929a9d07a3e4520d744298a957a774563ca8ba/image-png/image.png)
+
+![](https://fabricate.hackclub-assets.com/93894bb3fe287193f0abc8ab14d7d307319cfd9ae860197594fce1750db4bede/image-png/image.png)
+
+so how are these different from the old versions? first of all, they're quite a bit lower down, thus closer to the bottom motor blocks, making the entire z axis setup require much less belt length. not much about the actual tensioning is much different, though; the max theoretical movement range is slightly larger, from 6 to 8mm. additionally, I fixed an issue where somehow the belt was rubbing against the walls, bending it slightly; however, most of the changes are aesthetic. everything is a lot rounder and more chamfered, giving it both extra strength and obvious coolness >:D
+
+it also uses two m3 screws + t-nuts instead of one m5 to hold it to the crossbar on which it's mounted (along with the long m5 bolt that goes through the crossbar to the extrusion below it), hopefully not impacting its rigidity, while reducing the number of m5 screws needed in favor of my plethora of m3x12 countersunks.
+
+oh yeah, the tensioning block also uses an m5 nut (like the z motor blocks do) for tensioning rather than a heat set insert, making it waay stronger, not to mention easier to assemble. the only drawback here is that a nut is 4mm thick, while an insert is 8mm thick; thus the tensioning screw has half the nut to possibly hold, which partially decreases its maximum tensioning range. I don't think there'll be an issue, though, as the previous design had way more than enough range, and the new one has optimizations to counter the lessened range.
+
+yippee! maybe printhead time now????????? :fear:
+
+**Total time spent: 2h 30m**
