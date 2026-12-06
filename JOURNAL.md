@@ -144,3 +144,39 @@ oh yeah, the tensioning block also uses an m5 nut (like the z motor blocks do) f
 yippee! maybe printhead time now????????? :fear:
 
 **Total time spent: 2h 30m**
+
+# December 6, 2026: working on x axis
+
+ok welp retroactive journaling time
+
+a few days ago i decided to start working on the x-axis next, since it connects directly to the z axis and impacts the printhead and y axis. naturally, I first made the lil thingies that connect the x to the z:
+
+<img width="1027" height="690" alt="image" src="https://github.com/user-attachments/assets/9cd2c575-a2bb-4906-9746-518a1fb50aab" />
+
+<img width="619" height="636" alt="image" src="https://github.com/user-attachments/assets/5b43f8b3-a324-452a-9ba3-e396ebb7d71c" />
+
+the belt wraps around those two little pegs from either side, with the teeth looping back around to mesh together and lock it in place. infinitely better than the last design. the end cap (seen in the first img) is held on by two screws--but wait, where do those screws go????? actually, those pegs are hollow: the flat face in front is only 0.3mm thick, and is a "sacrificial layer"; when 3d printing, it lets the part stick more wholly to the bed, but can be easily punctured with a screwdriver for assembly. I used the same tactic here:
+
+<img width="1052" height="696" alt="image" src="https://github.com/user-attachments/assets/0ff2bc55-40e7-47fa-b10a-0f4c22abce27" />
+
+<img width="1027" height="815" alt="image" src="https://github.com/user-attachments/assets/9cf95be5-981c-4371-bf68-302b5a614d32" />
+
+these two little slots are for M3 nuts. they slide in and the long screws from before grab onto them. I'm planning to use M3x30s for this, so that the bolt can protrude through the length of the part and give it some more stability. but to stick so far in, it has to go past the nuts; thus a floating hole is required. floating holes are problematic since they normally require supports, but support generation and removal from that small hole can be really difficult. and so, instead of printing a hole on thin air, it's smarter to print a single layer of a full bridge, and then printing the hole on top of it. then it can, again, be punctured when it's assembled.
+
+anyways, I next made the thingy that connects the linear rails to the Z axis:
+
+<img width="1471" height="824" alt="image" src="https://github.com/user-attachments/assets/913f9951-7d04-4fa9-9441-6d9ca0ca239d" />
+
+this was pretty basic. the only difference from my previous design (other than the beautiful chamfers of course) is that it doesn't hug the back of the linear rail. why? assembly. the last version used an incredibly dumb method of installing the x axis: the x extrusion must be installed onto its holder first, or else the mounting points will be covered up. therefore the entire x axis should be put on in one piece, and if the top crossbar is already in place, that means putting it on from the front. of course I didn't realize this, so I prevented it from being assemble-able from the front by adding portions that cover the linear rails from the _back!_ this forced me to install the x axis at the same time as its linear rails; along with the frame, before the crossbar is installed. ideally the z axis is installed before the x, so forcing the entire x installation before the z _can_ be assembled (requiring parts mounting to the crossbar) is silly.
+
+so I fixed it!
+
+something I also fixed was the print orientation of this piece. image for context:
+
+<img width="1447" height="817" alt="image" src="https://github.com/user-attachments/assets/25d7f4ea-b0c7-4187-884a-97b3ff129d07" />
+
+the original design split this into two parts: the piece connecting to the linear rail & wrapping around the front, and the piece that's currently sticking out from the front face and has the motor screw holes. thus, the first piece was totally flat on the front, perfect for 3d printing on, right? wrong. this puts a layer line right at the spot where it juts out at a 90-degree to connect to the linear rail, making it far weaker and prone to snapping under stress. and so, I took measures to make sure it can now be printed in the orientation of the above image; so that the extrusion line wraps right around, combining it into a perfectly intermeshing piece. The only concern here is aesthetics: see that lil chamfer at the bottom left? the original design used a much, much steeper overhang: since it was printed flat, it didn't matter. but now I'm forced to keep it mostly flat down there, and that chamfer is the most I can afford to pull off the build plate. it looks boxy, it looks kinda silly, but functionally it's far superior. I'm hoping to improve it as I keep chipping away at it, and I don't necessarily think it'll look _bad_, but it might have looked better.
+
+im ngl the thought processes I've had while making this thing are way too long and complex to express in a simple devlog. I wish I could upload my thoughts to github, but, seeing as that's impossible, this will have to suffice.
+
+**Total time spent: 5h**
