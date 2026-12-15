@@ -180,3 +180,61 @@ the original design split this into two parts: the piece connecting to the linea
 im ngl the thought processes I've had while making this thing are way too long and complex to express in a simple devlog. I wish I could upload my thoughts to github, but, seeing as that's impossible, this will have to suffice.
 
 **Total time spent: 5h**
+
+# December 14, 2026: finished x axis
+
+ok welp retroactive journaling time x2
+
+over the past few days, I've finished the x axis! the left side was pretty easy to complete; I just carved out the motor hole + belt path, made an outer shroud, and polished the whole thing up over a ~1.5 hour sitting:
+
+<img width="1283" height="646" alt="image" src="https://github.com/user-attachments/assets/0357bf0c-2aaf-42b3-9cd8-eee00da22885" />
+<img width="1261" height="629" alt="image" src="https://github.com/user-attachments/assets/2e91d08c-73e8-4756-a6bb-30bb0547d175" />
+<img width="1306" height="676" alt="image" src="https://github.com/user-attachments/assets/7a5c0994-700e-4d2d-ba25-24bcc7eb75a0" />
+
+this screw here isn't new from the old design, but i made it look much nicer:
+
+<img width="1086" height="658" alt="image" src="https://github.com/user-attachments/assets/ca62498f-b6e9-4422-9992-dfb1bb28cc72" />
+
+coolio. next, I mirrored all this to the other side, and began the reshaping. I deleted all the mirrored chamfers and such that would interfere with the tensioning system, then started some sketches of generally how I thought it might work. determined to make this tensioning system far better than the previous (even though I haven't really had any issues with the last one), I looked around for the best motor-side tensioner design. I came across this one: <https://www.printables.com/model/338646-nema-17-stepper-motor-bracket-mount-belt-tensioner/>
+
+it looked quite nice. a screw on either side of the motor seemed firmer, but at the same time i was skeptical about uneven tensioning, or when one screw is tightened more than the other. as I figure it, lots of people use two-screw tensioners (enough for them to be recommended & popular), so it can't hurt me either.
+
+on a related note, yes I would jump off a cliff if everyone else was. resistance to the tension of peer pressure is not one of my strong suits.
+
+however, resistance to the tension of 3d printer belts _is_, and so I modeled my own version of the printables above (which was, sadly, designed in tinkercad). I backtracked from the rough alternative model I'd already had...
+
+<img width="1114" height="649" alt="image" src="https://github.com/user-attachments/assets/6259cda4-c2c9-419b-b2df-80b14d6455e2" />
+
+...and designed this beauty.
+
+<img width="1122" height="655" alt="image" src="https://github.com/user-attachments/assets/7851232e-c6d8-44d2-9c37-1f80f7019554" />
+
+<img width="1393" height="679" alt="image" src="https://github.com/user-attachments/assets/27e0b4bf-77bc-48e3-872f-0d4589ca8eda" />
+
+<img width="1400" height="685" alt="image" src="https://github.com/user-attachments/assets/eaca8bc2-f831-4b5a-abc8-4cf46ef0b06d" />
+
+<img width="1151" height="684" alt="image" src="https://github.com/user-attachments/assets/831899fe-471a-4a94-bc2c-e33edee59bb0" />
+
+<img width="1180" height="647" alt="image" src="https://github.com/user-attachments/assets/52126539-06d8-4f6f-92b1-dcc3d516a3a5" />
+
+I then gave it a shroud with my logo:
+
+<img width="1021" height="650" alt="image" src="https://github.com/user-attachments/assets/ccdc4df6-a472-4c30-b940-889ad949e75b" />
+
+This was surprisingly pretty difficult, and not for any good reason. The objectively bad reason was that these chamfers:
+
+<img width="909" height="635" alt="image" src="https://github.com/user-attachments/assets/744a347c-09bf-4e85-b03e-70a4c8e6fc91" />
+
+didn't want to function at all, let alone properly. my first idea was to print the thing on the flat face flush with the front of the main piece, but I quickly decided against it after I saw all those bridges. it's indented like that to make room for the lil circular bulgy bit (technical term) of the moving motor block. anyways, it took a lot of errors and warnings to get the chamfers where they are now (don't worry, the timeline is all cleaned up), and you can now scarcely tell anything malicious happened at all.
+
+<img width="1054" height="669" alt="image" src="https://github.com/user-attachments/assets/990e6924-10a3-43e2-aa45-288e15f256fe" />
+
+the lil flat extendy bit (again, a technical term) connected to the shroud is for covering the unsightly hole in which the motor tensions, and also to provide a flat face for the part to print, upright, on.
+
+<img width="1135" height="686" alt="image" src="https://github.com/user-attachments/assets/e91a97f3-55ac-4b72-addd-8aa0b66dd787" />
+
+I added chamfers onto the protruding segments of my logo here to make printing vertically easier. ideally they won't affect its appearance overmuch.
+
+oki doki awesome sauce, time to do printhead ig
+
+**Total time spent: 4.5 hours**
