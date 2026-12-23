@@ -238,3 +238,75 @@ I added chamfers onto the protruding segments of my logo here to make printing v
 oki doki awesome sauce, time to do printhead ig
 
 **Total time spent: 4.5 hours**
+
+# December 22, 2026: began printhead and y axis
+
+hai peoples
+
+retroactive journaling time x3
+
+## printhead
+
+since finishing the x axis, I've begun figuring out how the printhead's gonna work. i figured to use the same components as the original design (orbiter v2 extruder, lancer long hotend, cr touch probe, 5020 cooling fans, 3010 heat sink fan) and started deciding how to arrange them best. i thought about having the 5020 cooling fans horizontal, so that they can point inwards towards the nozzle for better direct cooling. however, I was having quite a lot of doubt regarding sheet cooling vs direct part cooling; that is, how best to cool ABS, which likes general broad cooling more than local, high-pressure airflow near the nozzle. the typical solution here is to have big fat fans mounted on the gantry or similar, like the LH Stinger does, pointing towards the bed and blowing a ton of air all spread out. but then you still need printhead-mounted cooling of some sort. after much deliberation and asking around in the Ice Cream Factory discord server, I came to the conclusion that my best option is to buy nice big sheet cooling gantry fans (which can double as bed fans to help with chamber temps), and then to mount two 4010 radials which I already own onto the printhead. the 5020s can go cry in a corner ig. I got lots of useful information from @MetricTonsofCooling, who brought to attention that the two 5020s mounted on the printhead would be quite a lot heavier than two 4010s—not ideal for a high speed x axis. besides that, the 5020s were decently overkill for ABS given the sheet cooling. the 4010s should hopefully still be sufficient for PETG and/or PLA should I print those as well. I can't mount them horizontally, however, due to a simple fact pertaining to the resulting intersection into the gantry:
+
+<img width="983" height="664" alt="image" src="https://github.com/user-attachments/assets/cf4c2cc8-3ff9-490f-a72f-ef71262cb71c" />
+
+oh well. the dragonburner uses upright 4010s; I should be fine.
+
+while I was at it, I also researched CPAP. I'd always thought it was super expensive n stuff, but after actually looking around, it's really not that bad at all. really the main reason I'm not using it now is I'm scared of designing CPAP ducts.... maybe later. anyways I found some 7530 gdstime fans for a pretty good price that would fit well on the gantry, and I think they'll have ample airflow. the LH Stinger uses two 9733s for its 235mm bed, so I think two 7530s for a 180mm bed should work alright. 9733s are more expensive and draw a bunch more power, although they do have about twice the airflow and twice the pressure. but my guess is they'd be overkill for this small bed printing ABS, which of course doesn't need a whole lot of cooling anyways.
+
+<img width="1567" height="766" alt="image" src="https://github.com/user-attachments/assets/fb1812dd-7fc6-4cd0-a3a2-9c0414d4b5d7" />
+
+all that said and done, I finally arranged the printhead components coherently:
+
+<img width="1057" height="692" alt="image" src="https://github.com/user-attachments/assets/fca217ac-0cef-401b-97de-096dd670a739" />
+
+<img width="938" height="675" alt="image" src="https://github.com/user-attachments/assets/e97397da-4e13-4c42-9f31-398a6f9f05f2" />
+
+around this time I also started a tally of the screws I'm using. I did this for the simple purpose of trying not to... well... run out. my screw supply is ever dwindling, leaving me to minmax the sizes I'm using. so far I have something like this:
+
+<img width="839" height="816" alt="image" src="https://github.com/user-attachments/assets/701fec2c-a642-41d8-b0e7-0fb03b34607c" />
+
+right now I'm in M3x22 and M3x30 deficit. I have some extra 22mm's that I can use, but the M3x30s are a little concerning. the old printhead uses four of them, so I think I can nab two of them for use elsewhere if I work it out right. who knows, maybe I'll find some scattered around my room.
+
+however I think I'll quite likely end up buying a bunch of screws with my order of sheet cooling fans. I'll wait until I'm more finished with the design to do that, in case I find I'll need anything else. motor heatsinks would be a nice touch. perhaps I add some 4010 axial fans too.
+
+as an aside: as I'm writing this, I'm doing more research into active nema 17 cooling. I found heatsinks on aliexpress that are super cheap and look good, as well as a [printables design](https://www.printables.com/model/529359-nema-17-heat-sink-and-fan-mount) for a 4010 fan mount utilizing that heatsink. it's designed to be mounted on the bottom of a motor, so it'll work well on the cel's y axis, but not the x; at its closest to the bed, the motors are sorta in front of the z axis system. so I think I'll make a lil side mount and attach the heat sinks on the sides of the motors.
+
+ANYWAYS I was looking for 4010 axials and found some cheap ones that I'd recognized I'd gotten before. when I looked at reviews, I found myself!! TWICE!! I'd gotten the fans twice before and left a review each time lolll
+
+if you can find the fans I'm talking about and show me my reviews I'll give you a virtual cookie.
+
+## y axis
+ 
+alrighty, now for the Y axis. so far I've just made the bed mount, but it's looking very nice.
+
+<img width="1159" height="627" alt="image" src="https://github.com/user-attachments/assets/5350954d-d599-45ec-ab3a-3703d1a387b8" />
+
+mm yum
+
+this time I've actually modeled the magnetic sheet and the PEI build plate too! and added a cheeky "Anicept" hehe
+
+<img width="1109" height="621" alt="image" src="https://github.com/user-attachments/assets/35e7879d-65ad-40bb-b5e0-02f96f3fc6ff" />
+
+<img width="1065" height="677" alt="image" src="https://github.com/user-attachments/assets/350439e5-844e-45c5-a5b8-65ca1dac53d8" />
+
+<img width="1060" height="649" alt="image" src="https://github.com/user-attachments/assets/2760953b-16a9-4e50-84e6-d0cf01654658" />
+
+<img width="1068" height="680" alt="image" src="https://github.com/user-attachments/assets/6904e703-f6db-4592-9c6b-5d4ed1bc0431" />
+
+I think you can kinda see how the belt goes in from the bottom, wraps around that lil bottom piece with the nuts in it, and goes around to be clamped down by the... clamp... up top which has the screws that go into the bottom nuts. I took heavy inspiration from the LH stinger here, minus the two separate chassis pieces and the bed tensioner.
+
+one think I was a lil concerned about here was the bed travel; would it be able to go like 100mm in each direction? or would the lil extendy bits under the chassis go past the extrusion it's on, and collide with the motor mounts?
+
+<img width="990" height="535" alt="image" src="https://github.com/user-attachments/assets/4e9b88aa-13a0-4387-aaf8-0a632dfc2570" />
+
+never fear, we're all good!!
+
+after having modeled the bed and stuff, I'm looking at a total Z axis travel of 173mm. totally respectable in my opinion. it's a little on the short side, but I shouldn't be printing anything that tall anyways.
+
+alrighty i think that's it. I'll keep workin on the printhead methinks, and then I'll do the y motor mounts. and that'll... kinda be it
+
+oh wait no it wont i've gotta do the gantry fans lol
+
+mk bai
