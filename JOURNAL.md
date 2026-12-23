@@ -310,3 +310,5 @@ alrighty i think that's it. I'll keep workin on the printhead methinks, and then
 oh wait no it wont i've gotta do the gantry fans lol
 
 mk bai
+
+**Total time spent: 6 hours**
